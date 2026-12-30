@@ -1,0 +1,6 @@
+# large build artifacts (GitHub rejects files over 100 MB)
+output/merged/
+*.gguf
+output/checkpoints/*/optimizer.pt
+__pycache__/
+output/adapter/*.safetensors

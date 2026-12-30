@@ -1,0 +1,81 @@
+WARNING:accelerate.big_modeling:Some parameters are on the meta device because they were offloaded to the cpu.
+trainable params: 29,097,984 || all params: 6,948,663,808 || trainable%: 0.4188
+train 88 val 10
+{'loss': '3.258', 'grad_norm': '2.125', 'learning_rate': '0.0002', 'epoch': '0.3636'}
+{'loss': '3.279', 'grad_norm': '2.25', 'learning_rate': '0.0001983', 'epoch': '0.5455'}
+{'loss': '2.852', 'grad_norm': '1.207', 'learning_rate': '0.0001932', 'epoch': '0.7273'}
+{'loss': '2.665', 'grad_norm': '1.262', 'learning_rate': '0.000185', 'epoch': '0.9091'}
+{'loss': '2.959', 'grad_norm': '1.874', 'learning_rate': '0.0001739', 'epoch': '1'}
+
+ 80%|████████  | 8/10 [00:13<00:03,  1.89s/it][A
+ 90%|█████████ | 9/10 [00:15<00:01,  1.86s/it][A
+100%|██████████| 10/10 [00:17<00:00,  1.85s/it][A                                              
+100%|██████████| 10/10 [00:17<00:00,  1.85s/it][A
+{'loss': '2.529', 'grad_norm': '1.124', 'learning_rate': '0.0001603', 'epoch': '1.182'}
+{'loss': '2.168', 'grad_norm': '1.273', 'learning_rate': '0.0001446', 'epoch': '1.364'}
+{'loss': '2.459', 'grad_norm': '1.382', 'learning_rate': '0.0001274', 'epoch': '1.545'}
+{'loss': '2.23', 'grad_norm': '1.119', 'learning_rate': '0.0001092', 'epoch': '1.727'}
+{'loss': '2.211', 'grad_norm': '1.06', 'learning_rate': '9.077e-05', 'epoch': '1.909'}
+{'loss': '2.345', 'grad_norm': '2.222', 'learning_rate': '7.263e-05', 'epoch': '2'}
+
+ 80%|████████  | 8/10 [00:13<00:03,  1.91s/it][A
+ 90%|█████████ | 9/10 [00:15<00:01,  1.94s/it][A
+100%|██████████| 10/10 [00:17<00:00,  1.96s/it][A                                               
+100%|██████████| 10/10 [00:17<00:00,  1.96s/it][A
+                                               [A 72%|███████▏  | 13/18 [10:36<03:42, 44.40s/it]                                                72%|███████▏  | 13/18 [10:36<03:42, 44.40s/it] 78%|███████▊  | 14/18 [11:16<02:52, 43.03s/it]                                                78%|███████▊  | 14/18 [11:16<02:52, 43.03s/it] 83%|████████▎ | 15/18 [11:56<02:05, 41.93s/it]                                                83%|████████▎ | 15/18 [11:56<02:05, 41.93s/it] 89%|████████▉ | 16/18 [12:35<01:22, 41.27s/it]                                                89%|████████▉ | 16/18 [12:35<01:22, 41.27s/it] 94%|█████████▍| 17/18 [13:16<00:41, 41.17s/it]                                                94%|█████████▍| 17/18 [13:16<00:41, 41.17s/it]100%|██████████| 18/18 [13:36<00:00, 34.72s/it]                                               100%|██████████| 18/18 [13:36<00:00, 34.72s/it]{'eval_loss': '2.744', 'eval_runtime': '19.03', 'eval_samples_per_second': '0.526', 'eval_steps_per_second': '0.526', 'epoch': '2'}
+{'loss': '1.985', 'grad_norm': '1.304', 'learning_rate': '5.543e-05', 'epoch': '2.182'}
+{'loss': '2.217', 'grad_norm': '1.476', 'learning_rate': '3.974e-05', 'epoch': '2.364'}
+{'loss': '2.174', 'grad_norm': '1.296', 'learning_rate': '2.61e-05', 'epoch': '2.545'}
+{'loss': '1.97', 'grad_norm': '1.283', 'learning_rate': '1.498e-05', 'epoch': '2.727'}
+{'loss': '1.921', 'grad_norm': '1.215', 'learning_rate': '6.753e-06', 'epoch': '2.909'}
+{'loss': '2.074', 'grad_norm': '1.829', 'learning_rate': '1.703e-06', 'epoch': '3'}
+
+ 80%|████████  | 8/10 [00:11<00:03,  1.64s/it][A
+ 90%|█████████ | 9/10 [00:13<00:01,  1.61s/it][A
+100%|██████████| 10/10 [00:15<00:00,  1.62s/it][A                                               
+                                               [A100%|██████████| 18/18 [13:53<00:00, 34.72s/it]
+100%|██████████| 10/10 [00:15<00:00,  1.62s/it][A
+                                               [A                                               100%|██████████| 18/18 [13:54<00:00, 34.72s/it]{'eval_loss': '2.724', 'eval_runtime': '16.69', 'eval_samples_per_second': '0.599', 'eval_steps_per_second': '0.599', 'epoch': '3'}
+{'train_runtime': '834', 'train_samples_per_second': '0.317', 'train_steps_per_second': '0.022', 'train_loss': '2.487', 'epoch': '3'}
+Traceback (most recent call last):
+  File "/home/oscar/Code/general-projects/lora-social-media/scripts/train.py", line 109, in <module>
+    trainer.train()
+  File "/home/oscar/venvs/qwen-lora/lib/python3.12/site-packages/transformers/trainer.py", line 1591, in train
+    return inner_training_loop(
+  File "/home/oscar/venvs/qwen-lora/lib/python3.12/site-packages/transformers/trainer.py", line 1691, in _inner_training_loop
+    return self._finalize_training(trial, num_train_samples, start_time)
+  File "/home/oscar/venvs/qwen-lora/lib/python3.12/site-packages/transformers/trainer.py", line 2066, in _finalize_training
+    self._load_best_model()
+  File "/home/oscar/venvs/qwen-lora/lib/python3.12/site-packages/transformers/trainer.py", line 3838, in _load_best_model
+    model.load_adapter(self.state.best_model_checkpoint, active_adapter)
+  File "/home/oscar/venvs/qwen-lora/lib/python3.12/site-packages/peft/peft_model.py", line 1752, in load_adapter
+    dispatch_model(
+  File "/home/oscar/venvs/qwen-lora/lib/python3.12/site-packages/accelerate/big_modeling.py", line 430, in dispatch_model
+    attach_align_device_hook_on_blocks(
+  File "/home/oscar/venvs/qwen-lora/lib/python3.12/site-packages/accelerate/hooks.py", line 704, in attach_align_device_hook_on_blocks
+    attach_align_device_hook_on_blocks(
+  File "/home/oscar/venvs/qwen-lora/lib/python3.12/site-packages/accelerate/hooks.py", line 704, in attach_align_device_hook_on_blocks
+    attach_align_device_hook_on_blocks(
+  File "/home/oscar/venvs/qwen-lora/lib/python3.12/site-packages/accelerate/hooks.py", line 704, in attach_align_device_hook_on_blocks
+    attach_align_device_hook_on_blocks(
+  [Previous line repeated 2 more times]
+  File "/home/oscar/venvs/qwen-lora/lib/python3.12/site-packages/accelerate/hooks.py", line 686, in attach_align_device_hook_on_blocks
+    attach_execution_device_hook(
+  File "/home/oscar/venvs/qwen-lora/lib/python3.12/site-packages/accelerate/hooks.py", line 479, in attach_execution_device_hook
+    attach_execution_device_hook(
+  File "/home/oscar/venvs/qwen-lora/lib/python3.12/site-packages/accelerate/hooks.py", line 479, in attach_execution_device_hook
+    attach_execution_device_hook(
+  File "/home/oscar/venvs/qwen-lora/lib/python3.12/site-packages/accelerate/hooks.py", line 468, in attach_execution_device_hook
+    if not hasattr(module, "_hf_hook") and len(module.state_dict()) > 0:
+  File "/home/oscar/venvs/qwen-lora/lib/python3.12/site-packages/torch/nn/modules/module.py", line 2270, in state_dict
+    module.state_dict(
+  File "/home/oscar/venvs/qwen-lora/lib/python3.12/site-packages/torch/nn/modules/module.py", line 2267, in state_dict
+    self._save_to_state_dict(destination, prefix, keep_vars)
+  File "/home/oscar/venvs/qwen-lora/lib/python3.12/site-packages/bitsandbytes/nn/modules.py", line 606, in _save_to_state_dict
+    for k, v in self.weight.quant_state.as_dict(packed=True).items():
+  File "/home/oscar/venvs/qwen-lora/lib/python3.12/site-packages/bitsandbytes/functional.py", line 567, in as_dict
+    "nested_offset": self.offset.item(),
+  File "/home/oscar/venvs/qwen-lora/lib/python3.12/site-packages/torch/_meta_registrations.py", line 8086, in meta_local_scalar_dense
+    raise RuntimeError("Tensor.item() cannot be called on meta tensors")
+RuntimeError: Tensor.item() cannot be called on meta tensors
+100%|██████████| 18/18 [13:55<00:00, 46.43s/it]
