@@ -32,10 +32,14 @@ LORA = dict(
     r=16, lora_alpha=32, lora_dropout=0.05, bias="none", task_type="CAUSAL_LM",
     target_modules=["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"],
 )
-EPOCHS = 3
+import os
+
+# Defaults = original plan (effective batch 16, 3 epochs). Run 2 overrides via env vars.
+EPOCHS = int(os.environ.get("EPOCHS", 3))
 LR = 2e-4
 PER_DEVICE_BS = 1          # plan: effective batch 16; reduce bs / raise accumulation on OOM
-GRAD_ACCUM = 16            # effective batch = 1 * 16 = 16
+GRAD_ACCUM = int(os.environ.get("GRAD_ACCUM", 16))   # effective batch = 1 * GRAD_ACCUM
+PATIENCE = int(os.environ.get("PATIENCE", 1))
 
 model, tok = load()
 model = prepare_model_for_kbit_training(model, use_gradient_checkpointing=True,
@@ -88,9 +92,9 @@ args = TrainingArguments(
     eval_strategy="epoch",
     save_strategy="epoch",
     save_total_limit=None,         # keep every epoch checkpoint
-    load_best_model_at_end=True,
-    metric_for_best_model="eval_loss",
-    greater_is_better=False,
+    load_best_model_at_end=False,
+    metric_for_best_model="eval_loss",  # needed by EarlyStoppingCallback
+    greater_is_better=False,  # reloading the adapter crashes on this setup; pick best epoch from logs
     seed=SEED,
     data_seed=SEED,
     report_to=[],
@@ -104,17 +108,23 @@ trainer = Trainer(
     eval_dataset=val_ds,
     data_collator=DataCollatorForSeq2Seq(tok, padding=True, label_pad_token_id=-100, pad_to_multiple_of=8),
     callbacks=[JsonLogger(OUT / "logs" / "train_log.jsonl"),
-               EarlyStoppingCallback(early_stopping_patience=1)],  # stop once val loss rises past its minimum
+               EarlyStoppingCallback(early_stopping_patience=PATIENCE)],  # stop once val loss stops improving
 )
 trainer.train()
 
-best = trainer.state.best_model_checkpoint
 (OUT / "logs" / "best.json").write_text(json.dumps({
-    "best_model_checkpoint": best,
     "best_metric_eval_loss": trainer.state.best_metric,
     "history": trainer.state.log_history,
 }, indent=1), encoding="utf-8")
 
-trainer.model.save_pretrained(str(OUT / "adapter"))
-print("best checkpoint:", best, "best eval_loss:", trainer.state.best_metric, flush=True)
+# Copy the best epoch's adapter (lowest eval_loss) to adapter/; the Trainer's own reload is disabled.
+evals = [h for h in trainer.state.log_history if "eval_loss" in h]
+best_epoch = min(evals, key=lambda h: h["eval_loss"])["epoch"]
+import shutil
+per_epoch_steps = trainer.state.max_steps // EPOCHS
+best_ckpt = OUT / "checkpoints" / f"checkpoint-{int(round(best_epoch)) * per_epoch_steps}"
+(OUT / "adapter").mkdir(parents=True, exist_ok=True)
+for f in ["adapter_config.json", "adapter_model.safetensors", "README.md"]:
+    shutil.copy(best_ckpt / f, OUT / "adapter" / f)
+print("best epoch", best_epoch, "copied from", best_ckpt, flush=True)
 print("adapter saved to", OUT / "adapter", flush=True)

@@ -4,3 +4,8 @@ output/merged/
 output/checkpoints/*/optimizer.pt
 __pycache__/
 output/adapter/*.safetensors
+output/checkpoints/
+output/run2/checkpoints/
+output/run2/adapter/*.safetensors
+output/logs/gen_*
+output/logs/tmp_out.txt

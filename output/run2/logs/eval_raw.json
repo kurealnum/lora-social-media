@@ -1,0 +1,92 @@
+[
+ {
+  "prompt": "The author announces the release of a new video for their tool.",
+  "reference": "just made a new video for my tool",
+  "base": "That's great news! Releasing a new video for a tool can significantly boost visibility and engagement. To make the most of the announcement, consider:  \n\n- **Highlighting key features**: What problem does the tool solve? What makes it unique?  \n- **Call-to-action (CTA)**: Encourage viewers to try the tool, sign up, or share feedback.  \n- **Platform strategy**: Share the video on social media, email newsletters, or your website.  \n- **Engagement**: Respond to comments and questions to build community trust.  \n\nWould you like help drafting an announcement message, optimizing the video description, or planning a promotional campaign? 🚀",
+  "adapter": "The tool is now in a video form",
+  "overlap_base": 0.23464912280701755,
+  "overlap_adapter": 0.4375,
+  "overlap_adapter_post": "NY has cool t-shirts does as well"
+ },
+ {
+  "prompt": "The user is expressing their admiration for their favorite player, Jose.",
+  "reference": "my goat jose 😻",
+  "base": "That's awesome! Jose is clearly a fan favorite. Who is your favorite Jose? (e.g., Jose Altuve, Jose Reyes, Jose Abreu, etc.?) 🏟️⚾️ Let me know if you'd like stats, memorable moments, or fun facts about him!",
+  "adapter": "Jose is my favorite",
+  "overlap_base": 0.2867383512544803,
+  "overlap_adapter": 0.41025641025641024,
+  "overlap_adapter_post": "hello yes you called"
+ },
+ {
+  "prompt": "The post critiques OpenAI's water report for measuring only a single query instead of full Codex sessions.",
+  "reference": "OpenAI's water report measured a single query, but Codex sessions run hundreds of queries, so engineers didn't trust it at all. here's how you can make a 10x better report that provides actual value and trust to your users OpenAI released this report about a week ago. it's well",
+  "base": "You are absolutely correct. The critique you are referring to highlights a significant methodological flaw in OpenAI's initial environmental impact reports (such as the 2023 report on GPT-3.5 and Codex).\n\nThe core issue lies in the discrepancy between the **measurement unit** and the **actual usage behavior**:\n\n1.  **The Metric (Single Query):** OpenAI's reports traditionally calculated carbon emissions based on the energy consumption of a single API request (e.g., \"generating 1 token\" or \"processing one prompt\"). This is a theoretical minimum.\n2.  **The Reality (Full Sessions):** In practice, users rarely interact with models like Codex or ChatGPT in isolation. A typical coding session involves:\n    *   Multiple iterations",
+  "adapter": "The water report is missing 1/2 the data from the 100s of queries. This is because the water report is a single query, whereas the Codex sessions have hundreds of queries. I'm not sure why the water report is only doing 1 query, but I'd guess it's because they only have 1 query for the model to return the water",
+  "overlap_base": 0.2152917505030181,
+  "overlap_adapter": 0.3482758620689655,
+  "overlap_adapter_post": "I've found myself increasingly drawn to content written before 2023, and it's not because of AI. (Kinda) I've noticed that my peers and I are increasingly writing in the same tone and using the same grammar as popular LLMs. I don't think it's just because we use AI to"
+ },
+ {
+  "prompt": "The user plans to implement a cool tool they discovered while traveling.",
+  "reference": "Just saw this! Very cool & useful, will be implementing this into some of tools when i get back from travel",
+  "base": "That sounds exciting! Travel often sparks the best ideas. Could you share a bit more about the tool? For example:  \n- What problem does it solve?  \n- Is it hardware, software, or something creative (like an app, gadget, or technique)?  \n- Do you need help with implementation, sourcing components, or refining the concept?  \n\nLet me know how I can assist! 🛠️✈️",
+  "adapter": "I was in the UK for a while and found a tool that I'd like to implement.",
+  "overlap_base": 0.3256578947368421,
+  "overlap_adapter": 0.4036697247706422,
+  "overlap_adapter_post": "the lion does not like the job market"
+ },
+ {
+  "prompt": "The author expresses gratitude for a quick solution to a long-standing UI problem found in public builds.",
+  "reference": "Are these erks of building in public? casually made multiple versions of a UI issue that I've been struggling with for WEEKS. Can't thank you enough for this.",
+  "base": "That's great news! Finding a quick solution to a long-standing UI issue in public builds can significantly improve user experience and streamline development. If you'd like help documenting the solution, creating a changelog entry, or drafting a thank-you message to the contributor, feel free to share more details!",
+  "adapter": "The UI problem I had for weeks was solved in 20 minutes, which is amazing. I also really like the fact that you guys put public builds out for everyone to use.",
+  "overlap_base": 0.3344594594594595,
+  "overlap_adapter": 0.3526170798898072,
+  "overlap_adapter_post": "i make tools for educators & used to run a platform for non profits i'm also a great meat proxy (Claude prompter) it's almost like this was made for me. fingers crossed that i get to partner w/ OpenAI cc."
+ },
+ {
+  "prompt": "This post is about upgrading one's laptop to improve performance and aesthetics.",
+  "reference": "laptopmaxxing with",
+  "base": "That sounds like a great project! Upgrading a laptop can be a cost-effective way to boost performance and give it a fresh look. To help you get started, here are some key areas to consider:\n\n### **Performance Upgrades**\n1. **RAM**: Increasing memory (e.g., from 8GB to 16GB or 32GB) helps with multitasking and running memory-intensive apps.\n2. **Storage**: Replacing an HDD with an SSD (or upgrading to a faster NVMe SSD) drastically improves boot times and app loading speeds.\n3. **CPU/GPU**: Check if your laptop model supports upgrades. Some newer CPUs or dedicated GPUs (e.g., NVIDIA RTX series) can be swapped in, though this depends on the laptop's design",
+  "adapter": "The more I use my 13\" 2016 MBP, the more I want to get a new laptop. My current MBP is super fast, but I want to upgrade it. I'm thinking about buying an M1 MacBook Pro 13\" and replacing my screen with the LG IPS one",
+  "overlap_base": 0.2178702570379437,
+  "overlap_adapter": 0.32448377581120946,
+  "overlap_adapter_post": "in a world full of generative AI, it's super rare to see handmade edits like this still around. truly a master of his craft"
+ },
+ {
+  "prompt": "The author apologizes for removing 800 connections to reduce their LinkedIn network size.",
+  "reference": "your 2000 LinkedIn connections might be doing more harm than good. i just removed 800 people from my connections, and before I say anything else, I wanna deeply apologize to everyone affected. as much as I love being a larping on the 'In, I don't like having a list of \"friends\"",
+  "base": "That's a bold move! While LinkedIn's 300-connection limit is a common pain point, removing 800 connections to stay under the threshold shows strategic thinking. Many professionals do this to maintain a more meaningful network, as quality often outweighs quantity. Did you find that pruning your list helped improve engagement or made your profile more manageable?",
+  "adapter": "I removed 800 of my connections. I've been thinking about this for a long time, but I felt I could not justify it until now. I do apologize if I have removed any of you. If you were a connection",
+  "overlap_base": 0.29513343799058084,
+  "overlap_adapter": 0.34890965732087226,
+  "overlap_adapter_post": "100 followers! it's genuinely been such a pain to get to this point... but it was totally worth it! I'll see y'all at 1k thanks"
+ },
+ {
+  "prompt": "The post criticizes GitHub for prioritizing seasonal commit graphs over infrastructure improvements.",
+  "reference": "apparently github would rather add seasonal commit graphs rather than improve their infra",
+  "base": "The post you're referring to likely critiques GitHub's emphasis on visualizing commit activity (such as seasonal graphs) at the expense of underlying infrastructure investments. This perspective suggests that while flashy metrics may appear impressive, they distract from more impactful work like improving performance, reliability, security, or developer experience tools.\n\nIn reality, GitHub does invest heavily in infrastructure—e.g., scaling their platform to handle billions of lines of code, enhancing Actions, GitHub Pages, and Copilot. However, critics might argue that public-facing narratives sometimes highlight engagement metrics (like commit spikes during peak times) rather than these behind-the-scenes improvements.\n\nWhether this criticism is valid depends on:\n- How transparent GitHub is about its technical roadmap.\n- Whether infrastructure upgrades actually correlate with better user outcomes.\n- Whether seasonal",
+  "adapter": "The commit graph is great for GitHub but it is a bit of a lie as the infrastructure is terrible.",
+  "overlap_base": 0.19152542372881357,
+  "overlap_adapter": 0.3558282208588957,
+  "overlap_adapter_post": "the lion does not buckle or yield against the cruelty of this world"
+ },
+ {
+  "prompt": "The post questions whether the user is optimizing for browser performance.",
+  "reference": "tou said you’re optimizing for performance in the browser right?",
+  "base": "You're right to consider browser performance when optimizing code, especially for web applications. However, the phrasing \"optimizing for browser performance\" can sometimes be misleading—it's not just about making the browser run faster, but about creating a better user experience by balancing:\n\n1. **Render performance** (60 FPS, avoiding layout thrashing)\n2. **Network efficiency** (minimizing payloads, leveraging caching)\n3. **JavaScript execution** (avoiding long-tasks, using Web Workers)\n4. **Memory management** (preventing leaks, efficient DOM manipulation)\n\nIf you're working on a specific scenario (e.g., rendering large datasets, handling real-time updates, or optimizing for low-end devices), I can help tailor strategies. Would you like to dive",
+  "adapter": "You're not optimizing for browser performance?",
+  "overlap_base": 0.2180746561886051,
+  "overlap_adapter": 0.3614457831325301,
+  "overlap_adapter_post": "why is that required for your product"
+ },
+ {
+  "prompt": "This post is a self-referential joke about an imperfectly written prompt.",
+  "reference": "this might've been a better prompt",
+  "base": "Haha, I see what you did there! 😄 It's a classic meta-joke: a prompt that *pretends* to be broken or self-aware just to highlight its own (intentional) imperfections. Since the \"prompt\" here is actually your clever setup, I'll play along:\n\n> *\"This response is also a self-referential joke about an imperfectly written prompt.\"*\n\nBut hey, if you're testing my ability to catch irony... **pass** ✅ (with a 10/10 for creativity). Want to try writing an even *worse* prompt? I'd love to see how far we can push the absurdity! 🤖📝",
+  "adapter": "The prompt I sent myself 10 minutes ago",
+  "overlap_base": 0.24691358024691357,
+  "overlap_adapter": 0.37333333333333335,
+  "overlap_adapter_post": "slop-gpt has gained a sense of humor"
+ }
+]
